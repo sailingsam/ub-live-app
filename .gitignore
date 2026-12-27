@@ -1,0 +1,20 @@
+# Separate repo (the GitHub Pages privacy site)
+site/
+# Built apps and unrelated print files
+*.apk
+review-qr/
+.DS_Store
+
+# Android build output and machine-local files
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+
+# Signing key and passwords: never commit these
+*.jks
+keystore.properties
+# Local test-server certificate
+auto.crt
+auto.key

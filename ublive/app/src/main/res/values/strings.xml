@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">UB Live</string>
+  <string name="version_line" translatable="false">UB Live %1$s</string>
+  <string name="facebook" translatable="false">Facebook</string>
+  <string name="youtube" translatable="false">YouTube</string>
+  <string name="instagram" translatable="false">Instagram</string>
+
+  <string name="cd_flip">Switch camera</string>
+  <string name="cd_mic">Microphone on or off</string>
+  <string name="go_live">GO LIVE</string>
+  <string name="stop_live">STOP LIVE</string>
+  <string name="starting">Starting…</string>
+  <string name="stopping">Stopping…</string>
+  <string name="live_badge">LIVE</string>
+
+  <string name="st_off">Off</string>
+  <string name="st_ready">Ready ✓</string>
+  <string name="st_setup">Set up first</string>
+  <string name="st_need_key">Key needed</string>
+  <string name="st_connecting">Connecting…</string>
+  <string name="st_live">● Live</string>
+  <string name="st_reconnecting">Reconnecting…</string>
+  <string name="st_failed">Not working</string>
+
+  <string name="hint_choose">Tap the apps where you want to go live</string>
+  <string name="hint_ready">You will go live on: %1$s</string>
+  <string name="hint_connecting">Connecting, please wait…</string>
+  <string name="hint_live_all">You are live. People can see you now.</string>
+  <string name="hint_live_some">Live on %1$s. Still trying: %2$s</string>
+  <string name="hint_live_failed">Live on %1$s. Not working: %2$s</string>
+  <string name="hint_key_problem">Could not go live. The stream key looks wrong or old — it must be fixed in Settings.</string>
+  <string name="hint_net_problem">Internet problem. Trying again by itself — do not close.</string>
+  <string name="hint_mic_off">Mic is off — people cannot hear you</string>
+
+  <string name="perm_title">Camera and mic permission</string>
+  <string name="perm_text">To go live, the app needs your camera and microphone. Tap the button below, then tap \"Allow\".</string>
+  <string name="perm_button">Give permission</string>
+  <string name="perm_settings_text">Permission was refused. Open settings, tap \"Permissions\", and allow Camera and Microphone.</string>
+  <string name="perm_open_settings">Open settings</string>
+
+  <string name="dlg_stop_title">Stop the live?</string>
+  <string name="dlg_stop_text">The live will end on all apps.</string>
+  <string name="dlg_stop_yes">Yes, stop</string>
+  <string name="dlg_stop_no">No, keep live</string>
+
+  <string name="dlg_none_title">Choose an app</string>
+  <string name="dlg_none_text">First tap Facebook, YouTube or Instagram at the top, then press GO LIVE.</string>
+  <string name="dlg_no_net_title">No internet</string>
+  <string name="dlg_no_net_text">Turn on Wi‑Fi or mobile data, then try again.</string>
+  <string name="dlg_setup_title">%1$s is not set up</string>
+  <string name="dlg_setup_text">The stream key for %1$s has not been saved yet. This is done once in Settings.</string>
+  <string name="dlg_ig_title">Instagram key needed</string>
+  <string name="dlg_ig_text">Instagram gives a new key for every live. Get today\'s key first.</string>
+  <string name="dlg_ig_get">Get Instagram key</string>
+  <string name="dlg_ig_skip">Go live without Instagram</string>
+  <string name="dlg_ig_golive_title">One more step for Instagram</string>
+  <string name="dlg_ig_golive_text">Your video is reaching Instagram. Now open the Instagram page and press its \"Go live\" button.</string>
+  <string name="dlg_ig_open">Open Instagram</string>
+  <string name="dlg_settings_title">Open settings?</string>
+  <string name="dlg_settings_text">Settings are needed only for the first setup. Changing them can stop the live from working.</string>
+  <string name="open_settings">Open settings</string>
+  <string name="ok">OK</string>
+  <string name="cancel">Cancel</string>
+  <string name="later">Later</string>
+
+  <string name="err_title">Could not go live</string>
+  <string name="err_camera">The camera or mic could not start. Close other camera apps and try again.</string>
+  <string name="err_no_key">No stream key is saved. Open Settings and save the keys.</string>
+  <string name="err_fb_token">Facebook refused the token. A new Page token must be pasted in Settings.</string>
+  <string name="err_fb_api">Facebook did not answer. Check the internet and try again.</string>
+
+  <string name="detail_live">Working well. People can see you on %1$s.</string>
+  <string name="detail_connecting">Connecting to %1$s…</string>
+  <string name="detail_reconnecting">Connection to %1$s dropped. The app keeps trying by itself.</string>
+  <string name="detail_key_wrong">%1$s is not accepting the video. The stream key is probably wrong or old. Save a fresh key in Settings.</string>
+  <string name="detail_failed">%1$s is not working in this live.</string>
+  <string name="detail_reason">Technical detail: %1$s</string>
+
+  <string name="notif_channel">Live running</string>
+  <string name="notif_title">UB Live is running</string>
+  <string name="notif_text_live">You are live. Tap to open.</string>
+  <string name="notif_text_connecting">Connecting… Tap to open.</string>
+
+  <string name="settings_title">Settings</string>
+  <string name="set_language">Language</string>
+  <string name="set_lang_hi" translatable="false">हिन्दी</string>
+  <string name="set_lang_en" translatable="false">English</string>
+  <string name="set_quality">Video quality</string>
+  <string name="set_q_auto">Auto — best possible, adjusts by itself (recommended)</string>
+  <string name="set_q_high">High — needs fast Wi‑Fi</string>
+  <string name="set_q_normal">Normal — best for most homes</string>
+  <string name="set_q_low">Low — for slow internet</string>
+  <string name="set_quality_note">On Auto the app sends the sharpest video your internet can carry and lowers it by itself when the internet gets weak. The same video goes to every app, so 3 apps use 3 times the data.</string>
+  <string name="set_title_label">Live title (optional)</string>
+  <string name="set_key">Stream key</string>
+  <string name="set_paste">Paste</string>
+  <string name="set_fb_help">One time: on a computer open facebook.com/live/producer, choose the Page, choose \"Streaming software\", turn on \"Persistent stream key\" in Advanced settings. Copy the \"Stream key\" and paste it here.</string>
+  <string name="set_fb_auto">Automatic mode (advanced)</string>
+  <string name="set_fb_auto_help">The app creates the live post on the Page by itself, so nobody has to press \"Go live\" on Facebook. Needs the Page ID and a Page access token that does not expire (from developers.facebook.com, permission pages_manage_posts).</string>
+  <string name="set_fb_test">Test mode: only people who manage the Page can see the live</string>
+  <string name="set_fb_missing">This box is empty. Fill it, or turn Automatic mode off.</string>
+  <string name="set_fb_page_id">Page ID</string>
+  <string name="set_fb_token">Page access token</string>
+  <string name="set_ig_help">Instagram gives a new key for every live, so it is not saved here. On the main screen tap Instagram and follow the steps. Needs a Professional (Creator/Business) account.</string>
+  <string name="set_ig_open">Open Instagram helper</string>
+  <string name="set_save">Save</string>
+  <string name="set_saved">Saved</string>
+  <string name="set_bad_key">This does not look right for %1$s. Check and paste again.</string>
+  <string name="set_live_locked">Settings can not be changed during a live.</string>
+
+  <string name="ig_title">Instagram key</string>
+  <string name="ig_step_login">Step 1: Log in to Instagram on this page.</string>
+  <string name="ig_step_create">Step 2: Tap \"Create\" (＋) on the left, then \"Live video\". Type a title and tap Next.</string>
+  <string name="ig_step_found">Key found ✓ Tap the green button.</string>
+  <string name="ig_use_key">Use this key</string>
+  <string name="ig_paste_key">I copied the key — use it</string>
+  <string name="ig_done">Instagram is ready ✓</string>
+  <string name="ig_not_found">No Instagram key found yet. On the page tap \"Copy\" next to \"Stream key\", then tap this button again.</string>
+  <string name="ig_live_hint">Your video is reaching Instagram. Press \"Go live\" on this page. To end, press \"End live video\" here too.</string>
+  <string name="ig_back">Back to camera</string>
+  <string name="ig_reload">Reload</string>
+  <string name="default_title" translatable="false">Unique Boutique Live</string>
+  <string name="dlg_title_title">Title for today\'s live</string>
+  <string name="dlg_title_hint">Title</string>
+  <string name="err_yt_login">YouTube needs you to sign in with Google again. Open Settings and tap \"Sign in with Google\".</string>
+  <string name="err_yt_not_enabled">This YouTube channel is not allowed to go live yet. Turn on live streaming in YouTube Studio (a new channel waits 24 hours).</string>
+  <string name="err_yt_api">YouTube did not answer. Check the internet and try again.</string>
+  <string name="set_yt_login_help">Easiest: sign in with the Google account of the YouTube channel. Then the app asks for a title before every live and starts the live by itself. The first time Google shows a warning that the app is not verified: tap \"Advanced\", then \"Go to UB Live\".</string>
+  <string name="set_yt_connect">Sign in with Google</string>
+  <string name="set_yt_connected">Connected to YouTube channel: %1$s</string>
+  <string name="set_yt_disconnect">Disconnect</string>
+  <string name="set_yt_visibility">Who can see the live</string>
+  <string name="set_yt_public">Everyone (Public)</string>
+  <string name="set_yt_unlisted">Only people with the link (Unlisted) — for testing</string>
+  <string name="set_yt_connect_failed">Could not connect to YouTube. Check the internet and try again.</string>
+  <string name="set_yt_no_channel">This Google account has no YouTube channel. Choose the account that owns the channel.</string>
+  <string name="set_yt_help">Or without signing in: on a computer open studio.youtube.com → Create → Go live → Stream. Copy the \"Stream key\" and paste it here. With a key the title is set in YouTube Studio, not in the app.</string>
+  <string name="sch_title">Plan a live for later</string>
+  <string name="sch_when">When will you go live?</string>
+  <string name="sch_create">Plan it</string>
+  <string name="sch_working">Asking YouTube…</string>
+  <string name="sch_past">Choose a time that is at least 15 minutes from now and within 7 days.</string>
+  <string name="sch_done_title">Live is planned</string>
+  <string name="sch_done_text">“%1$s”\n%2$s\n\n%3$s\n\nSend the link to your customers. At that time press GO LIVE here and choose this live.</string>
+  <string name="sch_share">Share link</string>
+  <string name="sch_share_text">%1$s\n%2$s\nWatch live: %3$s</string>
+  <string name="sch_failed">The live could not be planned. Check the internet and try again.</string>
+  <string name="pick_title">Which live do you want to start?</string>
+  <string name="pick_new">New live (type a title)</string>
+  <string name="err_yt_scheduled_gone">This planned live is not available any more. Press GO LIVE again and choose “New live”.</string>
+  <string name="sch_part_failed">%1$s: could not be planned.\n(%2$s)</string>
+  <string name="sch_fb_on_page">announced on the Page</string>
+</resources>

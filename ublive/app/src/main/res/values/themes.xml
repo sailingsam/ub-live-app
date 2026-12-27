@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.UBLive" parent="Theme.Material3.Light.NoActionBar">
+    <item name="colorPrimary">@color/brand</item>
+    <item name="colorOnPrimary">@color/on_brand</item>
+    <item name="colorSecondary">@color/brand</item>
+    <item name="android:colorBackground">@color/surface</item>
+    <item name="android:statusBarColor">@color/brand_dark</item>
+  </style>
+
+  <style name="Theme.UBLive.Camera" parent="Theme.Material3.Dark.NoActionBar">
+    <item name="colorPrimary">@color/brand</item>
+    <item name="colorOnPrimary">@color/on_brand</item>
+    <item name="android:colorBackground">#000000</item>
+    <item name="android:windowBackground">@android:color/black</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="materialAlertDialogTheme">@style/ThemeOverlay.UBLive.Dialog</item>
+  </style>
+
+  <style name="ThemeOverlay.UBLive.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+    <item name="colorPrimary">#F48FB1</item>
+  </style>
+</resources>

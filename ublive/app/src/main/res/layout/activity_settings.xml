@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:orientation="vertical">
+
+  <com.google.android.material.appbar.MaterialToolbar
+      android:id="@+id/toolbar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:minHeight="?attr/actionBarSize"
+      android:background="@color/brand"
+      android:theme="@style/ThemeOverlay.Material3.Dark.ActionBar"
+      app:navigationIcon="@drawable/ic_back"
+      app:title="@string/settings_title"
+      app:titleTextColor="@color/on_brand" />
+
+  <ScrollView
+      android:id="@+id/scroll"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:clipToPadding="false"
+      android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+      <!-- YouTube -->
+      <TextView style="@style/SectionTitle" android:text="@string/youtube" android:textColor="@color/yt_red" />
+      <!-- signed in with Google: the app sets the title and starts the live itself -->
+      <LinearLayout
+          android:id="@+id/ytLoginGroup"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical">
+        <TextView
+            android:id="@+id/ytStatus"
+            style="@style/Help"
+            android:text="@string/set_yt_login_help" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ytConnect"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/set_yt_connect"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            app:cornerRadius="28dp" />
+        <LinearLayout
+            android:id="@+id/ytConnectedGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+          <TextView style="@style/Help" android:layout_marginTop="10dp" android:text="@string/set_yt_visibility" />
+          <RadioGroup
+              android:id="@+id/ytVisibility"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/ytPublic" style="@style/Radio" android:text="@string/set_yt_public" />
+            <RadioButton android:id="@+id/ytUnlisted" style="@style/Radio" android:text="@string/set_yt_unlisted" />
+          </RadioGroup>
+          <Button
+              android:id="@+id/ytDisconnect"
+              style="@style/Widget.Material3.Button.TextButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/set_yt_disconnect" />
+        </LinearLayout>
+      </LinearLayout>
+
+      <!-- or: paste a stream key (no title from the app) -->
+      <LinearLayout
+          android:id="@+id/ytKeyGroup"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="14dp"
+          android:orientation="vertical">
+        <TextView style="@style/Help" android:text="@string/set_yt_help" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/ytKeyLayout"
+            style="@style/Field"
+            android:hint="@string/set_key"
+            app:endIconMode="password_toggle">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/ytKey"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:importantForAutofill="no"
+              android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button
+            android:id="@+id/ytPaste"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/set_paste" />
+      </LinearLayout>
+
+      <View style="@style/Divider" />
+
+      <!-- Facebook -->
+      <TextView style="@style/SectionTitle" android:text="@string/facebook" android:textColor="@color/fb_blue" />
+      <TextView style="@style/Help" android:text="@string/set_fb_help" />
+      <LinearLayout
+          android:id="@+id/fbKeyGroup"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical">
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/fbKeyLayout"
+            style="@style/Field"
+            android:hint="@string/set_key"
+            app:endIconMode="password_toggle">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/fbKey"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:importantForAutofill="no"
+              android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button
+            android:id="@+id/fbPaste"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/set_paste" />
+      </LinearLayout>
+      <com.google.android.material.materialswitch.MaterialSwitch
+          android:id="@+id/fbAuto"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="4dp"
+          android:minHeight="48dp"
+          android:text="@string/set_fb_auto"
+          android:textSize="16sp" />
+      <LinearLayout
+          android:id="@+id/fbAutoGroup"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical"
+          android:visibility="gone">
+        <TextView style="@style/Help" android:text="@string/set_fb_auto_help" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/fbTest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/set_fb_test"
+            android:textSize="16sp" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/fbPageIdLayout"
+            style="@style/Field"
+            android:hint="@string/set_fb_page_id">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/fbPageId"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:importantForAutofill="no"
+              android:inputType="textNoSuggestions" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/fbTokenLayout"
+            style="@style/Field"
+            android:hint="@string/set_fb_token"
+            app:endIconMode="password_toggle">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/fbToken"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:importantForAutofill="no"
+              android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field"
+            android:hint="@string/set_title_label">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/liveTitle"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:importantForAutofill="no"
+              android:inputType="textCapSentences"
+              android:maxLength="200" />
+        </com.google.android.material.textfield.TextInputLayout>
+      </LinearLayout>
+
+      <View style="@style/Divider" />
+
+      <!-- Instagram -->
+      <TextView style="@style/SectionTitle" android:text="@string/instagram" android:textColor="@color/ig_pink" />
+      <TextView style="@style/Help" android:text="@string/set_ig_help" />
+      <Button
+          android:id="@+id/igOpen"
+          style="@style/Widget.Material3.Button.TonalButton"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="@string/set_ig_open" />
+
+      <View style="@style/Divider" />
+
+      <TextView style="@style/SectionTitle" android:text="@string/set_quality" />
+      <RadioGroup
+          android:id="@+id/quality"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/qAuto" style="@style/Radio" android:text="@string/set_q_auto" />
+        <RadioButton android:id="@+id/qHigh" style="@style/Radio" android:text="@string/set_q_high" />
+        <RadioButton android:id="@+id/qNormal" style="@style/Radio" android:text="@string/set_q_normal" />
+        <RadioButton android:id="@+id/qLow" style="@style/Radio" android:text="@string/set_q_low" />
+      </RadioGroup>
+      <TextView style="@style/Help" android:text="@string/set_quality_note" />
+
+      <View style="@style/Divider" />
+
+      <TextView style="@style/SectionTitle" android:text="@string/set_language" />
+      <RadioGroup
+          android:id="@+id/language"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="horizontal">
+        <RadioButton android:id="@+id/langHi" style="@style/Radio" android:layout_width="wrap_content" android:layout_marginEnd="24dp" android:text="@string/set_lang_hi" />
+        <RadioButton android:id="@+id/langEn" style="@style/Radio" android:layout_width="wrap_content" android:text="@string/set_lang_en" />
+      </RadioGroup>
+
+      <TextView
+          android:id="@+id/version"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="20dp"
+          android:textColor="@color/text_dim"
+          android:textSize="12sp" />
+    </LinearLayout>
+  </ScrollView>
+
+  <FrameLayout
+      android:id="@+id/saveBar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@color/panel"
+      android:padding="12dp">
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/save"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/set_save"
+        android:textAllCaps="false"
+        android:textSize="19sp"
+        app:cornerRadius="30dp" />
+  </FrameLayout>
+</LinearLayout>

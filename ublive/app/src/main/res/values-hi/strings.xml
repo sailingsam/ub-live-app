@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">UB Live</string>
+
+  <string name="cd_flip">कैमरा बदलें</string>
+  <string name="cd_mic">माइक चालू या बंद</string>
+  <string name="go_live">लाइव शुरू करें</string>
+  <string name="stop_live">लाइव बंद करें</string>
+  <string name="starting">शुरू हो रहा है…</string>
+  <string name="stopping">बंद हो रहा है…</string>
+  <string name="live_badge">LIVE</string>
+
+  <string name="st_off">बंद</string>
+  <string name="st_ready">तैयार ✓</string>
+  <string name="st_setup">सेटअप बाकी</string>
+  <string name="st_need_key">Key चाहिए</string>
+  <string name="st_connecting">जुड़ रहा है…</string>
+  <string name="st_live">● लाइव</string>
+  <string name="st_reconnecting">फिर जुड़ रहा है…</string>
+  <string name="st_failed">नहीं चला</string>
+
+  <string name="hint_choose">जहाँ लाइव आना है, ऊपर उस पर दबाएँ</string>
+  <string name="hint_ready">यहाँ लाइव होगा: %1$s</string>
+  <string name="hint_connecting">जुड़ रहा है, थोड़ा रुकिए…</string>
+  <string name="hint_live_all">आप लाइव हैं। लोग आपको देख रहे हैं।</string>
+  <string name="hint_live_some">%1$s पर लाइव। कोशिश जारी: %2$s</string>
+  <string name="hint_live_failed">%1$s पर लाइव। नहीं चला: %2$s</string>
+  <string name="hint_key_problem">लाइव नहीं हो पाया। Stream key गलत या पुरानी लग रही है — सेटिंग में ठीक करनी होगी।</string>
+  <string name="hint_net_problem">इंटरनेट में दिक्कत है। अपने आप फिर जुड़ेगा — बंद मत कीजिए।</string>
+  <string name="hint_mic_off">माइक बंद है — लोगों को आवाज़ नहीं आ रही</string>
+
+  <string name="perm_title">कैमरा और माइक की अनुमति</string>
+  <string name="perm_text">लाइव आने के लिए कैमरा और माइक चाहिए। नीचे का बटन दबाएँ, फिर \"Allow\" दबाएँ।</string>
+  <string name="perm_button">अनुमति दें</string>
+  <string name="perm_settings_text">अनुमति नहीं मिली। सेटिंग खोलें, \"Permissions\" दबाएँ और Camera व Microphone को Allow करें।</string>
+  <string name="perm_open_settings">सेटिंग खोलें</string>
+
+  <string name="dlg_stop_title">लाइव बंद करना है?</string>
+  <string name="dlg_stop_text">सभी जगह लाइव बंद हो जाएगा।</string>
+  <string name="dlg_stop_yes">हाँ, बंद करें</string>
+  <string name="dlg_stop_no">नहीं, चलने दें</string>
+
+  <string name="dlg_none_title">पहले चुनिए</string>
+  <string name="dlg_none_text">पहले ऊपर Facebook, YouTube या Instagram पर दबाएँ, फिर \"लाइव शुरू करें\" दबाएँ।</string>
+  <string name="dlg_no_net_title">इंटरनेट नहीं है</string>
+  <string name="dlg_no_net_text">Wi‑Fi या मोबाइल डेटा चालू करें, फिर दोबारा कोशिश करें।</string>
+  <string name="dlg_setup_title">%1$s का सेटअप बाकी है</string>
+  <string name="dlg_setup_text">%1$s की stream key अभी सेव नहीं हुई है। यह एक बार सेटिंग में करना होता है।</string>
+  <string name="dlg_ig_title">Instagram की key चाहिए</string>
+  <string name="dlg_ig_text">Instagram हर लाइव के लिए नई key देता है। पहले आज की key ले लीजिए।</string>
+  <string name="dlg_ig_get">Instagram key लें</string>
+  <string name="dlg_ig_skip">Instagram के बिना शुरू करें</string>
+  <string name="dlg_ig_golive_title">Instagram के लिए एक काम और</string>
+  <string name="dlg_ig_golive_text">आपका वीडियो Instagram तक पहुँच रहा है। अब Instagram का पेज खोलकर उसका \"Go live\" बटन दबाएँ।</string>
+  <string name="dlg_ig_open">Instagram खोलें</string>
+  <string name="dlg_settings_title">सेटिंग खोलनी है?</string>
+  <string name="dlg_settings_text">सेटिंग सिर्फ़ पहली बार सेटअप के लिए है। इसे बदलने से लाइव बंद हो सकता है।</string>
+  <string name="open_settings">सेटिंग खोलें</string>
+  <string name="ok">ठीक है</string>
+  <string name="cancel">रहने दें</string>
+  <string name="later">बाद में</string>
+
+  <string name="err_title">लाइव शुरू नहीं हुआ</string>
+  <string name="err_camera">कैमरा या माइक चालू नहीं हुआ। दूसरे कैमरा ऐप बंद करके दोबारा कोशिश करें।</string>
+  <string name="err_no_key">कोई stream key सेव नहीं है। सेटिंग में जाकर key सेव करें।</string>
+  <string name="err_fb_token">Facebook ने token नहीं माना। सेटिंग में नया Page token डालना होगा।</string>
+  <string name="err_fb_api">Facebook से जवाब नहीं आया। इंटरनेट देखकर दोबारा कोशिश करें।</string>
+
+  <string name="detail_live">सब ठीक चल रहा है। %1$s पर लोग आपको देख सकते हैं।</string>
+  <string name="detail_connecting">%1$s से जुड़ रहा है…</string>
+  <string name="detail_reconnecting">%1$s से कनेक्शन टूट गया। ऐप अपने आप फिर कोशिश कर रहा है।</string>
+  <string name="detail_key_wrong">%1$s वीडियो नहीं ले रहा। शायद stream key गलत या पुरानी है। सेटिंग में नई key सेव करें।</string>
+  <string name="detail_failed">इस लाइव में %1$s नहीं चल रहा।</string>
+  <string name="detail_reason">तकनीकी जानकारी: %1$s</string>
+
+  <string name="notif_channel">लाइव चालू है</string>
+  <string name="notif_title">UB Live चल रहा है</string>
+  <string name="notif_text_live">आप लाइव हैं। खोलने के लिए दबाएँ।</string>
+  <string name="notif_text_connecting">जुड़ रहा है… खोलने के लिए दबाएँ।</string>
+
+  <string name="settings_title">सेटिंग</string>
+  <string name="set_language">भाषा</string>
+  <string name="set_quality">वीडियो क्वालिटी</string>
+  <string name="set_q_auto">Auto — जितना अच्छा हो सके, अपने आप घटता-बढ़ता है (यही रखें)</string>
+  <string name="set_q_high">High — तेज़ Wi‑Fi चाहिए</string>
+  <string name="set_q_normal">Normal — ज़्यादातर घरों के लिए सही</string>
+  <string name="set_q_low">Low — धीमे इंटरनेट के लिए</string>
+  <string name="set_quality_note">Auto में ऐप उतना साफ़ वीडियो भेजता है जितना आपका इंटरनेट उठा सके, और इंटरनेट कमज़ोर हो तो अपने आप हल्का कर देता है। एक ही वीडियो हर ऐप को जाता है, इसलिए 3 ऐप पर 3 गुना डेटा लगता है।</string>
+  <string name="set_title_label">लाइव का टाइटल (ज़रूरी नहीं)</string>
+  <string name="set_key">Stream key</string>
+  <string name="set_paste">Paste</string>
+  <string name="set_fb_help">एक बार: कंप्यूटर पर facebook.com/live/producer खोलें, Page चुनें, \"Streaming software\" चुनें, Advanced settings में \"Persistent stream key\" चालू करें। \"Stream key\" कॉपी करके यहाँ paste करें।</string>
+  <string name="set_fb_auto">Automatic mode (advanced)</string>
+  <string name="set_fb_auto_help">ऐप खुद Page पर लाइव पोस्ट बना देता है, तो Facebook पर \"Go live\" दबाना नहीं पड़ता। इसके लिए Page ID और कभी expire न होने वाला Page access token चाहिए (developers.facebook.com से, permission pages_manage_posts)।</string>
+  <string name="set_fb_test">टेस्ट मोड: लाइव सिर्फ़ Page संभालने वालों को दिखेगा</string>
+  <string name="set_fb_missing">यह खाली है। इसे भरें, या Automatic mode बंद करें।</string>
+  <string name="set_fb_page_id">Page ID</string>
+  <string name="set_fb_token">Page access token</string>
+  <string name="set_ig_help">Instagram हर लाइव के लिए नई key देता है, इसलिए यहाँ सेव नहीं होती। मुख्य स्क्रीन पर Instagram दबाएँ और बताए गए स्टेप करें। Professional (Creator/Business) अकाउंट ज़रूरी है।</string>
+  <string name="set_ig_open">Instagram helper खोलें</string>
+  <string name="set_save">सेव करें</string>
+  <string name="set_saved">सेव हो गया</string>
+  <string name="set_bad_key">%1$s के लिए यह सही नहीं लग रहा। देखकर दोबारा paste करें।</string>
+  <string name="set_live_locked">लाइव के दौरान सेटिंग नहीं बदल सकते।</string>
+
+  <string name="ig_title">Instagram key</string>
+  <string name="ig_step_login">स्टेप 1: इस पेज पर Instagram में लॉग इन करें।</string>
+  <string name="ig_step_create">स्टेप 2: बाईं तरफ़ \"Create\" (＋) दबाएँ, फिर \"Live video\"। टाइटल लिखकर Next दबाएँ।</string>
+  <string name="ig_step_found">Key मिल गई ✓ हरा बटन दबाएँ।</string>
+  <string name="ig_use_key">यह key इस्तेमाल करें</string>
+  <string name="ig_paste_key">मैंने key कॉपी कर ली — इस्तेमाल करें</string>
+  <string name="ig_done">Instagram तैयार है ✓</string>
+  <string name="ig_not_found">अभी Instagram key नहीं मिली। पेज पर \"Stream key\" के पास \"Copy\" दबाएँ, फिर यह बटन दोबारा दबाएँ।</string>
+  <string name="ig_live_hint">आपका वीडियो Instagram तक पहुँच रहा है। इस पेज पर \"Go live\" दबाएँ। बंद करने के लिए भी यहीं \"End live video\" दबाएँ।</string>
+  <string name="ig_back">कैमरे पर वापस</string>
+  <string name="ig_reload">Reload</string>
+  <string name="dlg_title_title">आज के लाइव का टाइटल</string>
+  <string name="dlg_title_hint">टाइटल</string>
+  <string name="err_yt_login">YouTube के लिए Google से दोबारा साइन इन करना होगा। सेटिंग खोलकर \"Google से साइन इन करें\" दबाएँ।</string>
+  <string name="err_yt_not_enabled">इस YouTube चैनल पर अभी लाइव की अनुमति नहीं है। YouTube Studio में live streaming चालू करें (नए चैनल पर 24 घंटे लगते हैं)।</string>
+  <string name="err_yt_api">YouTube से जवाब नहीं आया। इंटरनेट देखकर दोबारा कोशिश करें।</string>
+  <string name="set_yt_login_help">सबसे आसान: जिस Google अकाउंट पर YouTube चैनल है उससे साइन इन करें। फिर ऐप हर लाइव से पहले टाइटल पूछेगा और लाइव खुद शुरू कर देगा। पहली बार Google चेतावनी दिखाएगा कि ऐप verified नहीं है: \"Advanced\" दबाएँ, फिर \"Go to UB Live\"।</string>
+  <string name="set_yt_connect">Google से साइन इन करें</string>
+  <string name="set_yt_connected">YouTube चैनल से जुड़ा है: %1$s</string>
+  <string name="set_yt_disconnect">हटाएँ</string>
+  <string name="set_yt_visibility">लाइव कौन देख सकता है</string>
+  <string name="set_yt_public">सब लोग (Public)</string>
+  <string name="set_yt_unlisted">सिर्फ़ लिंक वाले (Unlisted) — टेस्ट के लिए</string>
+  <string name="set_yt_connect_failed">YouTube से नहीं जुड़ पाया। इंटरनेट देखकर दोबारा कोशिश करें।</string>
+  <string name="set_yt_no_channel">इस Google अकाउंट पर कोई YouTube चैनल नहीं है। वह अकाउंट चुनें जिस पर चैनल है।</string>
+  <string name="set_yt_help">या बिना साइन इन के: कंप्यूटर पर studio.youtube.com खोलें → Create → Go live → Stream। \"Stream key\" कॉपी करके यहाँ paste करें। Key से टाइटल YouTube Studio में सेट होता है, ऐप में नहीं।</string>
+  <string name="sch_title">बाद के लिए लाइव तय करें</string>
+  <string name="sch_when">लाइव कब करना है?</string>
+  <string name="sch_create">तय करें</string>
+  <string name="sch_working">YouTube से पूछ रहे हैं…</string>
+  <string name="sch_past">ऐसा समय चुनें जो अभी से कम से कम 15 मिनट बाद और 7 दिन के अंदर हो।</string>
+  <string name="sch_done_title">लाइव तय हो गया</string>
+  <string name="sch_done_text">“%1$s”\n%2$s\n\n%3$s\n\nलिंक ग्राहकों को भेजें। उस समय यहाँ “लाइव शुरू करें” दबाएँ और यही लाइव चुनें।</string>
+  <string name="sch_share">लिंक भेजें</string>
+  <string name="sch_share_text">%1$s\n%2$s\nलाइव देखें: %3$s</string>
+  <string name="sch_failed">लाइव तय नहीं हो पाया। इंटरनेट देखकर दोबारा कोशिश करें।</string>
+  <string name="pick_title">कौन सा लाइव शुरू करना है?</string>
+  <string name="pick_new">नया लाइव (टाइटल लिखें)</string>
+  <string name="err_yt_scheduled_gone">यह तय किया हुआ लाइव अब उपलब्ध नहीं है। दोबारा “लाइव शुरू करें” दबाएँ और “नया लाइव” चुनें।</string>
+  <string name="sch_part_failed">%1$s: तय नहीं हो पाया।\n(%2$s)</string>
+  <string name="sch_fb_on_page">Page पर सूचना डाल दी गई</string>
+</resources>
